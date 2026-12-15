@@ -1,8 +1,8 @@
 # Task 4: Medical Diagnosis AI
 
 - **Full name:** Sanjana G
-- **CodTech Intern ID:** `[Enter your CodTech ID before submission]`
-- **Internship duration:** `[Enter the number of weeks]`
+- **CodTech Intern ID:** CIS814
+- **Internship duration:** 4 Weeks
 - **Project name:** Medical Diagnosis AI
 
 **CodTech Data Science Internship · Sanjana G**
